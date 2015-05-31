@@ -1,5 +1,5 @@
 * [Overview](https://developers.google.com/freebase/v1/mql-overview)
-* [Reference](https://developers.google.com/freebase/mql/) ([alternate](http://mql.freebaseapps.com/index.html))
+* [Reference](https://developers.google.com/freebase/mql/) ([alternate](http://mql.freebaseapps.com/index.html)) (see Chapter 3)
 * [Directives](http://wiki.freebase.com/wiki/MQL_directives)
 * [Operators](http://wiki.freebase.com/wiki/MQL_operators) ([more](https://developers.google.com/freebase/v1/mql-cookbook#--constrain-numeric-and-date-properties-))
 * [Read API](https://developers.google.com/freebase/v1/mqlread)
